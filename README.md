@@ -3,12 +3,19 @@
 Aplicação desktop em Python para monitoramento automático de preços de produtos em tempo real, com visualização gráfica integrada.
 
 🚀 Funcionalidades
+
 🔗 Inserção de URL de qualquer produto
+
 ⏱️ Monitoramento automático em intervalos definidos (em minutos)
+
 📉 Histórico de preços com gráfico dinâmico
+
 💰 Detecção e formatação de preços no padrão brasileiro (R$)
+
 🧠 Sistema inteligente de scraping com fallback (regex + meta tags)
+
 🔄 Atualização contínua sem travamentos (uso de threads)
+
 🌙 Interface moderna com tema dark (CustomTkinter)
 
 🛠️ Tecnologias utilizadas
